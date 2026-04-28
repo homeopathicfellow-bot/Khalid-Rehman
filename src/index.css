@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-clinic-green: #1B5E20;
+  --color-clinic-green-light: #2E7D32;
+  --color-clinic-gold: #D4AF37;
+  --color-clinic-gold-light: #F1C40F;
+  --color-clinic-offwhite: #F8FAF8;
+  --color-soft-bg: #F0F4F0;
+  --color-dark-text: #1A301A;
+}
+
+@layer base {
+  body {
+    @apply bg-clinic-offwhite text-dark-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.medical-gradient {
+  background: radial-gradient(circle at 50% 0%, rgba(6, 95, 70, 0.05) 0%, transparent 70%);
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-slate-200/50 shadow-sm;
+}
